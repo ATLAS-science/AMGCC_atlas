@@ -1,0 +1,12 @@
+# AMGCC 2019 (7th AMGCC), held with ACSOS (ICAC) 2019
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Towards Predicting GPGPU Performance for Concurrent Workloads | Sunggon Kim {Sunggon Kim Dblpidxdbgi}; Dongwhan Kim {Dongwhan Kim Dblpbcixjhcb}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}; Yongseok Son {Yongseok Son Dblpbdhxaihd}
+An I/O Isolation Scheme for Key-Value Store on Multiple Solid-State Drives | Hwajung Kim {Hwajung Kim Dblpbfbxeahd}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}; Yongseok Son {Yongseok Son Dblpbdhxaihd}
+Efficient Large-Scale Deep Learning Framework for Heterogeneous Multi-GPU Cluster | Youngrang Kim {Youngrang Kim Dblpccexhgie}; Hyeonseong Choi {Hyeonseong Choi Dblpcegxjfgj}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Hyunseung Jei {Hyunseung Jei Dblpcdcxjfjg}; Hongchan Roh {Hongchan Roh Dblphfxbicd}
+Network Resource Isolation in Serverless Cloud Function Service | Jeongchul Kim {Jeongchul Kim Dblpcegxjfhb}; Jungae Park {Jungae Park Dblpcegxjffe}; Kyungyong Lee {Kyungyong Lee Dblpjjxhiabyb}
+Gas Consumption-Aware Dynamic Load Balancing in Ethereum Sharding Environments | Sanghyeok Kim {Sanghyeok Kim Dblpcafxacai}; Jeho Song {Jeho Song Dblpcegxjfha}; Sangyeon Woo {Sangyeon Woo Dblpgdxgdb}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+Performance Analysis of Various Multi-and Many-Core Systems Centered on Memory | Seungwoo Rho {Seungwoo Rho Dblpbcjxfgic}; Jieun Choi {Jieun Choi Dblpgaxibji}; Geunchul Park {Geunchul Park Dblpcahxdeid}; Chan-Yeol Park {Chan-Yeol Park Dblpjixgbfa}
+Profiling Dynamic Data Access Patterns with Bounded Overhead and Accuracy | Seongjae Park {Seongjae Park Dblpbhdxdfdj}; Yunjae Lee {Yunjae Lee Dblpcegxehag}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}; Heon Y. Yeom {Heon Young Yeom Dblpfixecbb}
+TeX Bitmap Font Module for FreeType Rasterizer | Saima Majeed {Saima Majeed Dblpcegxjfch}; Ammar Ul Hassan {Ammar Ul Hassan Dblpcegxjffj}; Jaeyoung Choi {Jaeyoung Choi Dblpbhxbjaa}

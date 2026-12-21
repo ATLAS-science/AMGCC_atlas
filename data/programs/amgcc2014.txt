@@ -1,0 +1,11 @@
+# AMGCC 2014 (2nd AMGCC), held with CAC 2014
+# source: https://cac2014.cis.fiu.edu/program/CAC2014-Program.htm; dblp (conf/iccac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@invited Federation of Cloud Computing to Create a Uniform e-infrastructure for Research | David Wallom {David Wallom Dblpdcxbeeg}
+VM Auto-Scaling for Workflows in Hybrid Cloud Computing | Younsun Ahn {Younsun Ahn Dblpbfbxffcj}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
+Collaborative Multi-dimensional Dataset Processing with Distributed Cache Infrastructure in the Cloud | Youngmoon Eom {Youngmoon Eom Dblpbcfxgafb}; Jonghwan Moon {Jonghwan Moon Dblpbhexbhgc}; Jinwoong Kim {Jinwoong Kim Dblphaxbca}; Beomseok Nam {Beomseok Nam Dblpdjxgejb}
+Towards a Multi-cluster Analytical Engine for Transportation Data | Mark Shtern {Mark Shtern Dblpiixeaei}; Rizwan Mian {Rizwan Mian Dblpbbfxgcjf}; Marin Litoiu {Marin Litoiu Dblpffxiih}; Saeed Zareian {Saeed Zareian Dblpbfgxgdci}; Hossam Abdelgawad {Hossam Abdelgawad Dblpbdexafbe}; Ali Tizghadam {Ali Tizghadam Dblpgixdfbg}
+A User-Level File System for Fast Storage Devices | Yongseok Son {Yongseok Son Dblpbdhxaihd}; Nae Young Song {Nae Young Song Dblpbcjxfgba}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+High Performance Parallelization of Boyer-Moore Algorithm on Many-Core Accelerators | Yosang Jeong {Yosang Jeong Dblpbgixfghb}; Myungho Lee {Myungho Lee Dblpgbxbah}; Dukyun Nam {Dukyun Nam Dblpegxfbjd}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}
+Autonomic Resource Allocation and Delay Optimization of Distributed Applications on Cloud | Sarath Malipeddi; Pranav Nair; P. S. Saikrishna; Ramkrishna Pasumarthy {Ramkrishna Pasumarthy Dblpeaxjbie}

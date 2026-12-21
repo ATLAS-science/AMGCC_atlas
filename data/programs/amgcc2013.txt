@@ -1,0 +1,11 @@
+# AMGCC 2013 (1st AMGCC), held with CAC 2013
+# source: dblp (conf/cac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+An adaptive data transfer algorithm using block device reconfiguration in virtual MapReduce clusters | Kwonyong Lee {Kwonyong Lee Dblpijxbbcgb}; Yoonsung Nam {Yoonsung Nam Dblphcxfghb}; Taekhee Kim {Taekhee Kim Dblpbddxcgcj}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+Autonomic load balancing mechanisms in the P2P desktop grid | Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Beomseok Nam {Beomseok Nam Dblpdjxgejb}; Alan Sussman {Alan Sussman Dblpsxalansussman}
+A vision for monitoring cloud application platforms as sensor networks | Rustem Dautov {Rustem Dautov Dblpbdaxejfa}; Iraklis Paraskakis {Iraklis Paraskakis Dblpeexeaaf}
+An integrated management system of virtual resources based on virtualization API and data distribution service | Yongseong Cho {Yongseong Cho Dblphgxhfdg}; Jongsun Choi {Jongsun Choi Dblpfcxccgd}; Jaeyoung Choi {Jaeyoung Choi Dblpbhxbjaa}
+An allocation and provisioning model of science cloud for high throughput computing applications | Seoyoung Kim {Seoyoung Kim Dblpgbxejegyb}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
+Self-optimizing autonomic control of geographically distributed collaboration applications | Bogdan Solomon {Bogdan Solomon Dblpafxggbc}; Dan Ionescu {Dan Ionescu Dblphgxgfah}; Cristian Gadea {Cristian Gadea Dblpdixhfc}; Stejarel Veres {Stejarel Veres Dblphfxgcfa}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+Simulation process support for climate data analysis | YunHee Kang {YunHee Kang Dblpjexdad}; Sang Hwan Kung {Sang Hwan Kung Dblpfixbafgf}; Haeng Jin Jang {Haeng Jin Jang Dblpbdxdggg}

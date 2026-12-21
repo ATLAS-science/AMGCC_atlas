@@ -1,0 +1,11 @@
+# AMGCC 2015 (3rd AMGCC), held with CAC 2015
+# source: dblp (conf/iccac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Fine-Grained, Adaptive Resource Sharing for Real Pay-Per-Use Pricing in Clouds | Young Choon Lee {Young Choon Lee Dblpfcxgdci}; Youngjin Kim {Youngjin Kim Dblpghxdaciybb}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Sooyong Kang {Sooyong Kang Dblpbjxgfab}
+Feasibility of the Computation Task Offloading to GPGPU-enabled Devices in Mobile Cloud | Kihan Choi {Kihan Choi Dblpbifxcgji}; Jaehun Lee {Jaehun Lee Dblpbexice}; Youngjin Kim {Youngjin Kim Dblpghxdaciybb}; Sooyong Kang {Sooyong Kang Dblpbjxgfab}; Hyuck Han {Hyuck Han Dblpbhxfefa}
+Performance Analysis of Loosely Coupled Applications in Heterogeneous Distributed Computing Systems | Eunji Hwang {Eunji Hwang Dblpbcaxaehi}; Seontae Kim {Seontae Kim Dblpccxbafcc}; Tae-kyung Yoo {Tae-kyung Yoo Dblpbgfxcbab}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Young-ri Choi {Young-ri Choi Dblpaexgged}
+SCOUT: A Monitor and Profiler of Grid Resources for Large-Scale Scientific Computing | Md. Azam Hossain {Md. Azam Hossain Dblpbifxciag}; Hieu Trong Vu {Hieu Trong Vu Dblpbjbxeche}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Myungho Lee {Myungho Lee Dblpgbxbah}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}
+A CPU Overhead-Aware VM Placement Algorithm for Network Bandwidth Guarantee in Virtualized Data Centers | Kwonyong Lee {Kwonyong Lee Dblpijxbbcgb}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+An Empirical Evaluation of NVM Express SSD | Yongseok Son {Yongseok Son Dblpbdhxaihd}; Hara Kang {Hara Kang Dblpbifxcffh}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+A Job Dispatch Optimization Method on Cluster and Cloud for Large-Scale High-Throughput Computing Service | Jieun Choi {Jieun Choi Dblpgaxibji}; Seoyoung Kim {Seoyoung Kim Dblpgbxejegyb}; Theodora Adufu {Theodora Adufu Dblpbgixiagc}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
