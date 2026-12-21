@@ -1,0 +1,74 @@
+# One row per programme item of AMGCC. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2013	paper	An adaptive data transfer algorithm using block device reconfiguration in virtual MapReduce clusters	Kwonyong Lee#89/11261;Yoonsung Nam#72/5671;Taekhee Kim#133/2629;Sungyong Park#38/1991	dblp:conf/cac/LeeNKP13
+2013	paper	Autonomic load balancing mechanisms in the P2P desktop grid	Jik-Soo Kim#17/2725;Beomseok Nam#39/6491;Alan Sussman#s/AlanSussman	dblp:conf/cac/KimNS13
+2013	paper	A vision for monitoring cloud application platforms as sensor networks	Rustem Dautov#130/4950;Iraklis Paraskakis#44/4005	dblp:conf/cac/DautovP13
+2013	paper	An integrated management system of virtual resources based on virtualization API and data distribution service	Yongseong Cho#76/7536;Jongsun Choi#52/2263;Jaeyoung Choi#17/1900	dblp:conf/cac/ChoCC13
+2013	paper	An allocation and provisioning model of science cloud for high throughput computing applications	Seoyoung Kim#61/4946-1;Jik-Soo Kim#17/2725;Soonwook Hwang#85/988;Yoonhee Kim#31/6177	dblp:conf/cac/KimKHK13
+2013	paper	Self-optimizing autonomic control of geographically distributed collaboration applications	Bogdan Solomon#05/6612;Dan Ionescu#76/6507;Cristian Gadea#38/752;Stejarel Veres#75/6250;Marin Litoiu#55/887	dblp:conf/cac/SolomonIGVL13
+2013	paper	Simulation process support for climate data analysis	YunHee Kang#94/303;Sang Hwan Kung#58/10565;Haeng Jin Jang#13/3666	dblp:conf/cac/KangKJ13
+2014	invited	Federation of Cloud Computing to Create a Uniform e-infrastructure for Research	David Wallom#32/1446	https://cac2014.cis.fiu.edu/program/CAC2014-Program.htm
+2014	paper	VM Auto-Scaling for Workflows in Hybrid Cloud Computing	Younsun Ahn#151/5529;Yoonhee Kim#31/6177	dblp:conf/iccac/AhnK14
+2014	paper	Collaborative Multi-dimensional Dataset Processing with Distributed Cache Infrastructure in the Cloud	Youngmoon Eom#125/6051;Jonghwan Moon#174/1762;Jinwoong Kim#70/120;Beomseok Nam#39/6491	dblp:conf/iccac/EomMKN14
+2014	paper	Towards a Multi-cluster Analytical Engine for Transportation Data	Mark Shtern#88/4048;Rizwan Mian#115/6295;Marin Litoiu#55/887;Saeed Zareian#156/6328;Hossam Abdelgawad#134/0514;Ali Tizghadam#68/3516	dblp:conf/iccac/ShternMLZAT14
+2014	paper	A User-Level File System for Fast Storage Devices	Yongseok Son#137/0873;Nae Young Song#129/5610;Hyuck Han#17/5450;Hyeonsang Eom#54/1476;Heon Young Yeom#58/4211	dblp:conf/iccac/SonSHEY14
+2014	paper	High Performance Parallelization of Boyer-Moore Algorithm on Many-Core Accelerators	Yosang Jeong#168/5671;Myungho Lee#61/107;Dukyun Nam#46/5193;Jik-Soo Kim#17/2725;Soonwook Hwang#85/988	dblp:conf/iccac/JeongLNKH14
+2014	paper	Autonomic Resource Allocation and Delay Optimization of Distributed Applications on Cloud	Sarath Malipeddi#;Pranav Nair#;P. S. Saikrishna#;Ramkrishna Pasumarthy#40/9184	https://cac2014.cis.fiu.edu/program/CAC2014-Program.htm
+2015	paper	Fine-Grained, Adaptive Resource Sharing for Real Pay-Per-Use Pricing in Clouds	Young Choon Lee#52/6328;Youngjin Kim#67/3028-11;Hyuck Han#17/5450;Sooyong Kang#19/6501	dblp:conf/iccac/LeeKHK15
+2015	paper	Feasibility of the Computation Task Offloading to GPGPU-enabled Devices in Mobile Cloud	Kihan Choi#185/2698;Jaehun Lee#14/824;Youngjin Kim#67/3028-11;Sooyong Kang#19/6501;Hyuck Han#17/5450	dblp:conf/iccac/ChoiLKKH15
+2015	paper	Performance Analysis of Loosely Coupled Applications in Heterogeneous Distributed Computing Systems	Eunji Hwang#120/0478;Seontae Kim#22/10522;Tae-kyung Yoo#165/2101;Jik-Soo Kim#17/2725;Soonwook Hwang#85/988;Young-ri Choi#04/6643	dblp:conf/iccac/HwangKYKHC15
+2015	paper	SCOUT: A Monitor and Profiler of Grid Resources for Large-Scale Scientific Computing	Md. Azam Hossain#185/2806;Hieu Trong Vu#191/4274;Jik-Soo Kim#17/2725;Myungho Lee#61/107;Soonwook Hwang#85/988	dblp:conf/iccac/HossainVKLH15
+2015	paper	A CPU Overhead-Aware VM Placement Algorithm for Network Bandwidth Guarantee in Virtualized Data Centers	Kwonyong Lee#89/11261;Sungyong Park#38/1991	dblp:conf/iccac/LeeP15
+2015	paper	An Empirical Evaluation of NVM Express SSD	Yongseok Son#137/0873;Hara Kang#185/2557;Hyuck Han#17/5450;Heon Young Yeom#58/4211	dblp:conf/iccac/SonKHY15
+2015	paper	A Job Dispatch Optimization Method on Cluster and Cloud for Large-Scale High-Throughput Computing Service	Jieun Choi#60/8198;Seoyoung Kim#61/4946-1;Theodora Adufu#168/8062;Soonwook Hwang#85/988;Yoonhee Kim#31/6177	dblp:conf/iccac/ChoiKAHK15
+2016	paper	Improving Performance of Cloud Key-Value Storage Using Flushing Optimization	Yongseok Son#137/0873;Hara Kang#185/2557;Hyuck Han#17/5450;Heon Young Yeom#58/4211	dblp:conf/saso/SonKHY16
+2016	paper	KOHA: Building a Kafka-Based Distributed Queue System on the Fly in a Hadoop Cluster	Cao Ngoc Nguyen#185/2810;Jik-Soo Kim#17/2725;Soonwook Hwang#85/988	dblp:conf/saso/NguyenKH16
+2016	paper	An Energy-Aware Service Function Chaining and Reconfiguration Algorithm in NFV	Siri Kim#165/2065;Yunjung Han#199/3928;Sungyong Park#38/1991	dblp:conf/saso/KimHP16
+2016	paper	A Dynamic Message-Aware Communication Scheduler for Ceph Storage System	Yunjung Han#199/3928;Kwonyong Lee#89/11261;Sungyong Park#38/1991	dblp:conf/saso/HanLP16
+2016	paper	Enabling User-Policy-Confined VM Migration in Trusted Cloud Computing	Chuanwang Hou#181/3751;Chenlin Huang#40/3697;Huadong Dai#61/3869;Yan Ding#57/4533;Ligang He#36/5655;Mengluo Ji#j/MengluoJi	dblp:conf/saso/HouHDDHJ16
+2016	paper	An Adaptive Resource Provisioning Method Using Job History Learning Technique in Hybrid Infrastructure	Jieun Choi#60/8198;Yoonhee Kim#31/6177	dblp:conf/saso/ChoiK16
+2016	paper	Parameter Tuning Model for Optimizing Application Performance on GPU	Nhat-Phuong Tran#64/10422;Myungho Lee#61/107	dblp:conf/saso/TranL16
+2016	paper	Improving the Performance of Lustre File System in HPC Environments	Jaehyun Han#36/9541;Deoksang Kim#199/3966;Hyeonsang Eom#54/1476	dblp:conf/saso/HanKE16
+2016	paper	Utilizing Progressive File Layout Leveraging SSDs in HPC Cloud Environments	Donghun Koo#199/3940;Jik-Soo Kim#17/2725;Soonwook Hwang#85/988;Hyeonsang Eom#54/1476;Jaehwan Lee#25/6105-1	dblp:conf/saso/KooKHEL16
+2017	paper	Analysis of Service-Oriented DBMS Organization	Woong Sul#207/3504;Heon Young Yeom#58/4211;Kwangil Cho#207/3494;Hyungsoo Jung#45/1270	dblp:conf/saso/SulYCJ17
+2017	paper	A Case Study of Leveraging High-Throughput Distributed Message Queue System for Many-Task Computing on Hadoop	Cao Ngoc Nguyen#185/2810;Jik-Soo Kim#17/2725;Jaehwan Lee#25/6105-1;Soonwook Hwang#85/988	dblp:conf/saso/NguyenKLH17
+2017	paper	Performance Optimization of Communication Subsystem in Scale-Out Distributed Storage	Uiseok Song#207/3535;Bodon Jeong#207/3533;Sungyong Park#38/1991;Kwonyong Lee#89/11261	dblp:conf/saso/SongJPL17
+2017	paper	OMBM: Optimized Memory Bandwidth Management for Ensuring QoS and High Server Utilization	Hanul Sung#185/2560;Jeesoo Min#207/3469;Sujin Ha#207/3476;Hyeonsang Eom#54/1476	dblp:conf/saso/SungMHE17
+2017	paper	ZonFS: A Storage Class Memory File System with Memory Zone Partitioning on Linux	Jang Woong Kim#207/3518;Jae-Hoon Kim#78/534-7;Awais Khan#180/2449-2;Youngjae Kim#19/5848;Sungyong Park#38/1991	dblp:conf/saso/KimKKKP17
+2017	paper	SuperMan: A Novel System for Storing and Retrieving Scientific-Simulation Provenance for Efficient Job Executions on Computing Clusters	Young-Kyoon Suh#58/2945;Jin Ma#31/2986	dblp:conf/saso/SuhM17
+2017	paper	A Study on Optimal Scheduling Using High-Bandwidth Memory of Knights Landing Processor	Seungwoo Rho#129/5682;Geunchul Park#207/3483;Jik-Soo Kim#17/2725;Seoyoung Kim#61/4946-1;Dukyun Nam#46/5193	dblp:conf/saso/RhoPKKN17
+2017	paper	A Hybrid Cloud Resource Clustering Method Using Analysis of Application Characteristics	Yoori Oh#189/8258;Yoonhee Kim#31/6177	dblp:conf/saso/OhK17
+2018	paper	Efficient Classification of Application Characteristics by Using Hardware Performance Counters with Data Mining	Jieun Choi#60/8198;Geunchul Park#207/3483;Dukyun Nam#46/5193	dblp:conf/saso/ChoiPN18
+2018	paper	Effects of VM Placement Constraints in Heterogeneous Virtual Clusters	Seontae Kim#22/10522;Young-ri Choi#04/6643	dblp:conf/saso/KimC18
+2018	paper	Efficient Multi-GPU Memory Management for Deep Learning Acceleration	Youngrang Kim#224/7684;Jaehwan Lee#25/6105-1;Jik-Soo Kim#17/2725;Hyunseung Jei#232/9596;Hongchan Roh#75/1823	dblp:conf/saso/KimLKJR18
+2018	paper	Design of Skiplist Based Key-Value Store on Non-Volatile Memory	Qichen Chen#121/1532;Heon Young Yeom#58/4211	dblp:conf/saso/ChenY18
+2018	paper	DymGPU: Dynamic Memory Management for Sharing GPUs in Virtualized Clouds	Younghun Park#232/9588;Minwoo Gu#232/9599;Sungju Yoo#232/9590;Youngjae Kim#19/5848;Sungyong Park#38/1991	dblp:conf/saso/ParkGY0P18
+2018	paper	Design and Implementation of Software-Based Dynamically Connected Transport	Jiwoong Park#171/9306;Heon Young Yeom#58/4211	dblp:conf/saso/ParkY18
+2018	paper	High Performance Parallel KMP Algorithm on a Heterogeneous Architecture	Soeun Park#38/6366;Daehee Kim#31/373;Neungsoo Park#65/4472;Myungho Lee#61/107	dblp:conf/saso/ParkKPL18
+2018	paper	OMBM-ML: An Efficient Memory Bandwidth Management for Ensuring QoS and Improving Server Utilization	Jeesoo Min#207/3469;Hanul Sung#185/2560;Hyeonsang Eom#54/1476	dblp:conf/saso/MinSE18
+2018	paper	Toward an Adaptive Fair GPU Sharing Scheme in Container-Based Clusters	Jisun Oh#232/9597;Seoyoung Kim#61/4946-1;Yoonhee Kim#31/6177	dblp:conf/saso/OhKK18
+2019	paper	Towards Predicting GPGPU Performance for Concurrent Workloads	Sunggon Kim#83/3168;Dongwhan Kim#128/9721;Hyeonsang Eom#54/1476;Yongseok Son#137/0873	dblp:conf/saso/KimKES19
+2019	paper	An I/O Isolation Scheme for Key-Value Store on Multiple Solid-State Drives	Hwajung Kim#151/4073;Heon Young Yeom#58/4211;Yongseok Son#137/0873	dblp:conf/saso/KimYS19
+2019	paper	Efficient Large-Scale Deep Learning Framework for Heterogeneous Multi-GPU Cluster	Youngrang Kim#224/7684;Hyeonseong Choi#246/9569;Jaehwan Lee#25/6105-1;Jik-Soo Kim#17/2725;Hyunseung Jei#232/9596;Hongchan Roh#75/1823	dblp:conf/saso/KimC0KJR19
+2019	paper	Network Resource Isolation in Serverless Cloud Function Service	Jeongchul Kim#246/9571;Jungae Park#246/9554;Kyungyong Lee#99/7801-1	dblp:conf/saso/KimPL19
+2019	paper	Gas Consumption-Aware Dynamic Load Balancing in Ethereum Sharding Environments	Sanghyeok Kim#205/0208;Jeho Song#246/9570;Sangyeon Woo#63/631;Youngjae Kim#19/5848;Sungyong Park#38/1991	dblp:conf/saso/KimSW0P19
+2019	paper	Performance Analysis of Various Multi-and Many-Core Systems Centered on Memory	Seungwoo Rho#129/5682;Jieun Choi#60/8198;Geunchul Park#207/3483;Chan-Yeol Park#98/6150	dblp:conf/saso/RhoCPP19
+2019	paper	Profiling Dynamic Data Access Patterns with Bounded Overhead and Accuracy	Seongjae Park#173/3539;Yunjae Lee#246/4706;Yoonhee Kim#31/6177;Heon Y. Yeom#58/4211	dblp:conf/saso/ParkLKY19
+2019	paper	TeX Bitmap Font Module for FreeType Rasterizer	Saima Majeed#246/9527;Ammar Ul Hassan#246/9559;Jaeyoung Choi#17/1900	dblp:conf/saso/MajeedHC19
+2020	paper	Empirical Analysis of the I/O Characteristics of a Highly Integrated Many-Core Processor	Cheongjun Lee#277/0302;Jaehwan Lee#25/6105-1;Donghun Koo#199/3940;Chungyong Kim#267/7490;Jiwoo Bang#243/6214;Eun-Kyu Byun#83/2554;Hyeonsang Eom#54/1476	dblp:conf/acsos/Lee0KKBBE20
+2020	paper	SW Runtime Estimation using Automata Theory and Deep Learning on HPC	Hyunjoon Cheon#228/6835;Jinseung Ryu#277/0310;Chan Yeol Park#29/1075;Yo-Sub Han#h/YoSubHan	dblp:conf/acsos/CheonRPH20
+2020	paper	An Efficient and Parallel Bad Block Checker for Parallelism of Storage Devices	Jaehyun Han#36/9541;Guangyu Zhu#74/2674-3;Eunseo Lee#77/11262;Yongseok Son#137/0873	dblp:conf/acsos/HanZLS20
+2020	paper	Toward Interference-aware GPU Container Co-scheduling Learning from Application Profiles	Sejin Kim#163/0171;Yoonhee Kim#31/6177	dblp:conf/acsos/KimK20
+2020	paper	Hyperparameter Optimization for Deep Residual Learning in Image Classification	Abbas Jafar#277/0313;Myungho Lee#61/107	dblp:conf/acsos/JafarL20
+2020	paper	Performance Prediction of Sparse Matrix Multiplication on a Distributed BigData Processing Environment	Jueon Park#277/0291;Kyungyong Lee#99/7801-1	dblp:conf/acsos/ParkL20
+2020	paper	An adaptive page replacement scheme for scientific applications	Yunjae Lee#246/4706;Heon Y. Yeom#58/4211;Hyuck Han#17/5450	dblp:conf/acsos/LeeYH20
+2020	paper	Evaluating performance of Parallel Matrix Multiplication Routine on Intel KNL and Xeon Scalable Processors	Thi My Tuyen Nguyen#277/0295;Yoosang Park#189/5851;Jaeyoung Choi#17/1900;Raehyun Kim#214/7699	dblp:conf/acsos/NguyenPCK20
+2020	paper	An Energy-Efficient Service Scheduling Algorithm in Federated Edge Cloud	Yeonwoo Jeong#211/8090;Khan Esrat Maria#277/0309;Sungyong Park#38/1991	dblp:conf/acsos/JeongMP20
+2021	paper	An Efficient VM Scheduling Framework for Interactive Streaming Service	Jongbeen Han#241/6483;Minwook Lee#83/397;Chanho Choi#129/5459;Yongseok Son#137/0873;Hyeonsang Eom#54/1476	dblp:conf/acsos/HanLCSE21
+2021	paper	Data Separation Scheme on Lustre Metadata Server based on Multi-stream SSD	Cheongjun Lee#277/0302;Jaehwan Lee#25/6105-1;Chungyong Kim#267/7490;Jiwoo Bang#243/6214;Eun-Kyu Byun#83/2554;Hyeonsang Eom#54/1476	dblp:conf/acsos/LeeLKBBE21
+2021	paper	Development of QoS-aware agents with reinforcement learning for autoscaling of microservices on the cloud	Abeer Abdel Khaleq#240/5552;Ilkyeun Ra#r/IlkyeunRa	dblp:conf/acsos/KhaleqR21
+2021	paper	Implementing CUDA Unified Memory in the PyTorch Framework	Jake Choi#252/5198;Heon Young Yeom#58/4211;Yoonhee Kim#31/6177	dblp:conf/acsos/ChoiYK21
+2021	paper	Is Data Migration Evil in the NVM File System?	Jungwook Han#137/9821;Hongsu Byun#307/4772;Hyungjoon Kwon#307/4923;Sungyong Park#38/1991;Youngjae Kim#19/5848	dblp:conf/acsos/HanBKPK21
+2021	paper	MeLoN: Distributed Deep Learning meets the Big Data Platform	Dae-Cheol Kang#307/4933;Seoungbeom Heo#307/4969;Hyeounji Jang#307/4687;Hyeock-Jin Lee#307/4948;Minkyoung Cho#62/3350;Jik-Soo Kim#17/2725	dblp:conf/acsos/KangHJLCK21
+2021	paper	Q-Spark: QoS Aware Micro-batch Stream Processing System Using Spark	Suyeon Lee#10/8703;Yeonwoo Jeong#211/8090;Minwoo Kim#23/7980;Sungyong Park#38/1991	dblp:conf/acsos/LeeJKP21
+2021	paper	Towards Scalable Manycore-Aware Persistent B+- Trees for Efficient Indexing in Cloud Environments	Safdar Jamil#267/9736;Awais Khan#180/2449-2;Bernd Burastaller#307/4916;Youngjae Kim#19/5848	dblp:conf/acsos/JamilKBK21

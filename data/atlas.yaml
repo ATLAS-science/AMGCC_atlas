@@ -1,0 +1,21 @@
+# Settings of the AMGCC atlas. Read by tools/build_atlas.py.
+id: amgcc
+short: "AMGCC"
+name: "International Workshop on Autonomic Management of High Performance Grid and Cloud Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/AMGCC_atlas
+site: https://zebozebo702.github.io/AMGCC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at AMGCC, the International Workshop on Autonomic Management of High Performance Grid and Cloud Computing:
+  a workshop on grids and clouds of computers that manage themselves. It began in 2013 with the Cloud and Autonomic Computing Conference (CAC, later ICCAC) in Miami, met with it until 2015 and with SASO in 2016 and 2017, and from 2018 to 2021 with ICAC and its successor ACSOS.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the keynotes and invited talks of most years, the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

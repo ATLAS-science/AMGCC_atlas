@@ -1,0 +1,12 @@
+# AMGCC 2017 (5th AMGCC), held with SASO 2017
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Analysis of Service-Oriented DBMS Organization | Woong Sul {Woong Sul Dblpcahxdfae}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}; Kwangil Cho {Kwangil Cho Dblpcahxdeje}; Hyungsoo Jung {Hyungsoo Jung Dblpefxbcha}
+A Case Study of Leveraging High-Throughput Distributed Message Queue System for Many-Task Computing on Hadoop | Cao Ngoc Nguyen {Cao Ngoc Nguyen Dblpbifxciba}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}
+Performance Optimization of Communication Subsystem in Scale-Out Distributed Storage | Uiseok Song {Uiseok Song Dblpcahxdfdf}; Bodon Jeong {Bodon Jeong Dblpcahxdfdd}; Sungyong Park {Sungyong Park Dblpdixbjjb}; Kwonyong Lee {Kwonyong Lee Dblpijxbbcgb}
+OMBM: Optimized Memory Bandwidth Management for Ensuring QoS and High Server Utilization | Hanul Sung {Hanul Sung Dblpbifxcfga}; Jeesoo Min {Jeesoo Min Dblpcahxdegj}; Sujin Ha {Sujin Ha Dblpcahxdehg}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+ZonFS: A Storage Class Memory File System with Memory Zone Partitioning on Linux | Jang Woong Kim {Jang Woong Kim Dblpcahxdfbi}; Jae-Hoon Kim {Jae-Hoon Kim Dblphixfdeyh}; Awais Khan {Awais Khan Dblpbiaxceejyc}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+SuperMan: A Novel System for Storing and Retrieving Scientific-Simulation Provenance for Efficient Job Executions on Computing Clusters | Young-Kyoon Suh {Young-Kyoon Suh Dblpfixcjef}; Jin Ma {Jin Ma Dblpdbxcjig}
+A Study on Optimal Scheduling Using High-Bandwidth Memory of Knights Landing Processor | Seungwoo Rho {Seungwoo Rho Dblpbcjxfgic}; Geunchul Park {Geunchul Park Dblpcahxdeid}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Seoyoung Kim {Seoyoung Kim Dblpgbxejegyb}; Dukyun Nam {Dukyun Nam Dblpegxfbjd}
+A Hybrid Cloud Resource Clustering Method Using Analysis of Application Characteristics | Yoori Oh {Yoori Oh Dblpbijxicfi}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}

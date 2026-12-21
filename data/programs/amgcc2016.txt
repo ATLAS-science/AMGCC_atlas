@@ -1,0 +1,13 @@
+# AMGCC 2016 (4th AMGCC), held with SASO 2016
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Improving Performance of Cloud Key-Value Storage Using Flushing Optimization | Yongseok Son {Yongseok Son Dblpbdhxaihd}; Hara Kang {Hara Kang Dblpbifxcffh}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+KOHA: Building a Kafka-Based Distributed Queue System on the Fly in a Hadoop Cluster | Cao Ngoc Nguyen {Cao Ngoc Nguyen Dblpbifxciba}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}
+An Energy-Aware Service Function Chaining and Reconfiguration Algorithm in NFV | Siri Kim {Siri Kim Dblpbgfxcagf}; Yunjung Han {Yunjung Han Dblpbjjxdjci}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+A Dynamic Message-Aware Communication Scheduler for Ceph Storage System | Yunjung Han {Yunjung Han Dblpbjjxdjci}; Kwonyong Lee {Kwonyong Lee Dblpijxbbcgb}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+Enabling User-Policy-Confined VM Migration in Trusted Cloud Computing | Chuanwang Hou {Chuanwang Hou Dblpbibxdhfb}; Chenlin Huang {Chenlin Huang Dblpeaxdgjh}; Huadong Dai {Huadong Dai Dblpgbxdigj}; Yan Ding {Yan Ding Dblpfhxefdd}; Ligang He {Ligang He Dblpdgxfgff}; Mengluo Ji {Mengluo Ji Dblpjxmengluoji}
+An Adaptive Resource Provisioning Method Using Job History Learning Technique in Hybrid Infrastructure | Jieun Choi {Jieun Choi Dblpgaxibji}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
+Parameter Tuning Model for Optimizing Application Performance on GPU | Nhat-Phuong Tran {Nhat-Phuong Tran Dblpgexbaecc}; Myungho Lee {Myungho Lee Dblpgbxbah}
+Improving the Performance of Lustre File System in HPC Environments | Jaehyun Han {Jaehyun Han Dblpdgxjfeb}; Deoksang Kim {Deoksang Kim Dblpbjjxdjgg}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Utilizing Progressive File Layout Leveraging SSDs in HPC Cloud Environments | Donghun Koo {Donghun Koo Dblpbjjxdjea}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}

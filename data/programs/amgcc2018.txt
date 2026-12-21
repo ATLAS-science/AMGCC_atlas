@@ -1,0 +1,13 @@
+# AMGCC 2018 (6th AMGCC), held with ACSOS (ICAC) 2018
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Efficient Classification of Application Characteristics by Using Hardware Performance Counters with Data Mining | Jieun Choi {Jieun Choi Dblpgaxibji}; Geunchul Park {Geunchul Park Dblpcahxdeid}; Dukyun Nam {Dukyun Nam Dblpegxfbjd}
+Effects of VM Placement Constraints in Heterogeneous Virtual Clusters | Seontae Kim {Seontae Kim Dblpccxbafcc}; Young-ri Choi {Young-ri Choi Dblpaexgged}
+Efficient Multi-GPU Memory Management for Deep Learning Acceleration | Youngrang Kim {Youngrang Kim Dblpccexhgie}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Hyunseung Jei {Hyunseung Jei Dblpcdcxjfjg}; Hongchan Roh {Hongchan Roh Dblphfxbicd}
+Design of Skiplist Based Key-Value Store on Non-Volatile Memory | Qichen Chen {Qichen Chen Dblpbcbxbfdc}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+DymGPU: Dynamic Memory Management for Sharing GPUs in Virtualized Clouds | Younghun Park {Younghun Park Dblpcdcxjfii}; Minwoo Gu {Minwoo Gu Dblpcdcxjfjj}; Sungju Yoo {Sungju Yoo Dblpcdcxjfja}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+Design and Implementation of Software-Based Dynamically Connected Transport | Jiwoong Park {Jiwoong Park Dblpbhbxjdag}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+High Performance Parallel KMP Algorithm on a Heterogeneous Architecture | Soeun Park {Soeun Park Dblpdixgdgg}; Daehee Kim {Daehee Kim Dblpdbxdhd}; Neungsoo Park {Neungsoo Park Dblpgfxeehc}; Myungho Lee {Myungho Lee Dblpgbxbah}
+OMBM-ML: An Efficient Memory Bandwidth Management for Ensuring QoS and Improving Server Utilization | Jeesoo Min {Jeesoo Min Dblpcahxdegj}; Hanul Sung {Hanul Sung Dblpbifxcfga}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Toward an Adaptive Fair GPU Sharing Scheme in Container-Based Clusters | Jisun Oh {Jisun Oh Dblpcdcxjfjh}; Seoyoung Kim {Seoyoung Kim Dblpgbxejegyb}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}

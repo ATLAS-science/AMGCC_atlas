@@ -1,0 +1,13 @@
+# AMGCC 2020 (8th AMGCC), held with ACSOS (ICAC) 2020
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Empirical Analysis of the I/O Characteristics of a Highly Integrated Many-Core Processor | Cheongjun Lee {Cheongjun Lee Dblpchhxadac}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}; Donghun Koo {Donghun Koo Dblpbjjxdjea}; Chungyong Kim {Chungyong Kim Dblpcghxheja}; Jiwoo Bang {Jiwoo Bang Dblpcedxgcbe}; Eun-Kyu Byun {Eun-Kyu Byun Dblpidxcffe}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+SW Runtime Estimation using Automata Theory and Deep Learning on HPC | Hyunjoon Cheon {Hyunjoon Cheon Dblpccixgidf}; Jinseung Ryu {Jinseung Ryu Dblpchhxadba}; Chan Yeol Park {Chan Yeol Park Dblpcjxbahf}; Yo-Sub Han {Yo-Sub Han Dblphxyosubhan}
+An Efficient and Parallel Bad Block Checker for Parallelism of Storage Devices | Jaehyun Han {Jaehyun Han Dblpdgxjfeb}; Guangyu Zhu {Guangyu Zhu Dblphexcgheyd}; Eunseo Lee {Eunseo Lee Dblphhxbbcgc}; Yongseok Son {Yongseok Son Dblpbdhxaihd}
+Toward Interference-aware GPU Container Co-scheduling Learning from Application Profiles | Sejin Kim {Sejin Kim Dblpbgdxabhb}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
+Hyperparameter Optimization for Deep Residual Learning in Image Classification | Abbas Jafar {Abbas Jafar Dblpchhxadbd}; Myungho Lee {Myungho Lee Dblpgbxbah}
+Performance Prediction of Sparse Matrix Multiplication on a Distributed BigData Processing Environment | Jueon Park {Jueon Park Dblpchhxacjb}; Kyungyong Lee {Kyungyong Lee Dblpjjxhiabyb}
+An adaptive page replacement scheme for scientific applications | Yunjae Lee {Yunjae Lee Dblpcegxehag}; Heon Y. Yeom {Heon Young Yeom Dblpfixecbb}; Hyuck Han {Hyuck Han Dblpbhxfefa}
+Evaluating performance of Parallel Matrix Multiplication Routine on Intel KNL and Xeon Scalable Processors | Thi My Tuyen Nguyen {Thi My Tuyen Nguyen Dblpchhxacjf}; Yoosang Park {Yoosang Park Dblpbijxfifb}; Jaeyoung Choi {Jaeyoung Choi Dblpbhxbjaa}; Raehyun Kim {Raehyun Kim Dblpcbexhgjj}
+An Energy-Efficient Service Scheduling Algorithm in Federated Edge Cloud | Yeonwoo Jeong {Yeonwoo Jeong Dblpcbbxiaja}; Khan Esrat Maria {Khan Esrat Maria Dblpchhxadaj}; Sungyong Park {Sungyong Park Dblpdixbjjb}

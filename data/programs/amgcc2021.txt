@@ -1,0 +1,12 @@
+# AMGCC 2021 (9th AMGCC), held with ACSOS (ICAC) 2021
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+An Efficient VM Scheduling Framework for Interactive Streaming Service | Jongbeen Han {Jongbeen Han Dblpcebxgeid}; Minwook Lee {Minwook Lee Dblpidxdjh}; Chanho Choi {Chanho Choi Dblpbcjxfefj}; Yongseok Son {Yongseok Son Dblpbdhxaihd}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Data Separation Scheme on Lustre Metadata Server based on Multi-stream SSD | Cheongjun Lee {Cheongjun Lee Dblpchhxadac}; Jaehwan Lee {Jaehwan Lee Dblpcfxgbafyb}; Chungyong Kim {Chungyong Kim Dblpcghxheja}; Jiwoo Bang {Jiwoo Bang Dblpcedxgcbe}; Eun-Kyu Byun {Eun-Kyu Byun Dblpidxcffe}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Development of QoS-aware agents with reinforcement learning for autoscaling of microservices on the cloud | Abeer Abdel Khaleq {Abeer Abdel Khaleq Dblpceaxfffc}; Ilkyeun Ra {Ilkyeun Ra Dblprxilkyeunra}
+Implementing CUDA Unified Memory in the PyTorch Framework | Jake Choi {Jake Choi Dblpcfcxfbji}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}
+Is Data Migration Evil in the NVM File System? | Jungwook Han {Jungwook Han Dblpbdhxjicb}; Hongsu Byun {Hongsu Byun Dblpdahxehhc}; Hyungjoon Kwon {Hyungjoon Kwon Dblpdahxejcd}; Sungyong Park {Sungyong Park Dblpdixbjjb}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}
+MeLoN: Distributed Deep Learning meets the Big Data Platform | Dae-Cheol Kang {Dae-Cheol Kang Dblpdahxejdd}; Seoungbeom Heo {Seoungbeom Heo Dblpdahxejgj}; Hyeounji Jang {Hyeounji Jang Dblpdahxegih}; Hyeock-Jin Lee {Hyeock-Jin Lee Dblpdahxejei}; Minkyoung Cho {Minkyoung Cho Dblpgcxddfa}; Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}
+Q-Spark: QoS Aware Micro-batch Stream Processing System Using Spark | Suyeon Lee {Suyeon Lee Dblpbaxihad}; Yeonwoo Jeong {Yeonwoo Jeong Dblpcbbxiaja}; Minwoo Kim {Minwoo Kim Dblpcdxhjia}; Sungyong Park {Sungyong Park Dblpdixbjjb}
+Towards Scalable Manycore-Aware Persistent B+- Trees for Efficient Indexing in Cloud Environments | Safdar Jamil {Safdar Jamil Dblpcghxjhdg}; Awais Khan {Awais Khan Dblpbiaxceejyc}; Bernd Burastaller {Bernd Burastaller Dblpdahxejbg}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}
