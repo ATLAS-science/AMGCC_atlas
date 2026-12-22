@@ -1,73 +1,73 @@
-edition,year,kind,title,people,session,programme
-1,2013,paper,An adaptive data transfer algorithm using block device reconfiguration in virtual MapReduce clusters,Kwonyong Lee; Yoonsung Nam; Taekhee Kim; Sungyong Park,,amgcc2013.txt
-1,2013,paper,Autonomic load balancing mechanisms in the P2P desktop grid,Jik-Soo Kim; Beomseok Nam; Alan Sussman,,amgcc2013.txt
-1,2013,paper,A vision for monitoring cloud application platforms as sensor networks,Rustem Dautov; Iraklis Paraskakis,,amgcc2013.txt
-1,2013,paper,An integrated management system of virtual resources based on virtualization API and data distribution service,Yongseong Cho; Jongsun Choi; Jaeyoung Choi,,amgcc2013.txt
-1,2013,paper,An allocation and provisioning model of science cloud for high throughput computing applications,Seoyoung Kim; Jik-Soo Kim; Soonwook Hwang; Yoonhee Kim,,amgcc2013.txt
-1,2013,paper,Self-optimizing autonomic control of geographically distributed collaboration applications,Bogdan Solomon; Dan Ionescu; Cristian Gadea; Stejarel Veres; Marin Litoiu,,amgcc2013.txt
-1,2013,paper,Simulation process support for climate data analysis,YunHee Kang; Sang Hwan Kung; Haeng Jin Jang,,amgcc2013.txt
-2,2014,invited,Federation of Cloud Computing to Create a Uniform e-infrastructure for Research,David Wallom,,amgcc2014.txt
-2,2014,paper,VM Auto-Scaling for Workflows in Hybrid Cloud Computing,Younsun Ahn; Yoonhee Kim,,amgcc2014.txt
-2,2014,paper,Collaborative Multi-dimensional Dataset Processing with Distributed Cache Infrastructure in the Cloud,Youngmoon Eom; Jonghwan Moon; Jinwoong Kim; Beomseok Nam,,amgcc2014.txt
-2,2014,paper,Towards a Multi-cluster Analytical Engine for Transportation Data,Mark Shtern; Rizwan Mian; Marin Litoiu; Saeed Zareian; Hossam Abdelgawad; Ali Tizghadam,,amgcc2014.txt
-2,2014,paper,A User-Level File System for Fast Storage Devices,Yongseok Son; Nae Young Song; Hyuck Han; Hyeonsang Eom; Heon Young Yeom,,amgcc2014.txt
-2,2014,paper,High Performance Parallelization of Boyer-Moore Algorithm on Many-Core Accelerators,Yosang Jeong; Myungho Lee; Dukyun Nam; Jik-Soo Kim; Soonwook Hwang,,amgcc2014.txt
-2,2014,paper,Autonomic Resource Allocation and Delay Optimization of Distributed Applications on Cloud,Sarath Malipeddi; Pranav Nair; P. S. Saikrishna; Ramkrishna Pasumarthy,,amgcc2014.txt
-3,2015,paper,"Fine-Grained, Adaptive Resource Sharing for Real Pay-Per-Use Pricing in Clouds",Young Choon Lee; Youngjin Kim; Hyuck Han; Sooyong Kang,,amgcc2015.txt
-3,2015,paper,Feasibility of the Computation Task Offloading to GPGPU-enabled Devices in Mobile Cloud,Kihan Choi; Jaehun Lee; Youngjin Kim; Sooyong Kang; Hyuck Han,,amgcc2015.txt
-3,2015,paper,Performance Analysis of Loosely Coupled Applications in Heterogeneous Distributed Computing Systems,Eunji Hwang; Seontae Kim; Tae-kyung Yoo; Jik-Soo Kim; Soonwook Hwang; Young-ri Choi,,amgcc2015.txt
-3,2015,paper,SCOUT: A Monitor and Profiler of Grid Resources for Large-Scale Scientific Computing,Md. Azam Hossain; Hieu Trong Vu; Jik-Soo Kim; Myungho Lee; Soonwook Hwang,,amgcc2015.txt
-3,2015,paper,A CPU Overhead-Aware VM Placement Algorithm for Network Bandwidth Guarantee in Virtualized Data Centers,Kwonyong Lee; Sungyong Park,,amgcc2015.txt
-3,2015,paper,An Empirical Evaluation of NVM Express SSD,Yongseok Son; Hara Kang; Hyuck Han; Heon Young Yeom,,amgcc2015.txt
-3,2015,paper,A Job Dispatch Optimization Method on Cluster and Cloud for Large-Scale High-Throughput Computing Service,Jieun Choi; Seoyoung Kim; Theodora Adufu; Soonwook Hwang; Yoonhee Kim,,amgcc2015.txt
-4,2016,paper,Improving Performance of Cloud Key-Value Storage Using Flushing Optimization,Yongseok Son; Hara Kang; Hyuck Han; Heon Young Yeom,,amgcc2016.txt
-4,2016,paper,KOHA: Building a Kafka-Based Distributed Queue System on the Fly in a Hadoop Cluster,Cao Ngoc Nguyen; Jik-Soo Kim; Soonwook Hwang,,amgcc2016.txt
-4,2016,paper,An Energy-Aware Service Function Chaining and Reconfiguration Algorithm in NFV,Siri Kim; Yunjung Han; Sungyong Park,,amgcc2016.txt
-4,2016,paper,A Dynamic Message-Aware Communication Scheduler for Ceph Storage System,Yunjung Han; Kwonyong Lee; Sungyong Park,,amgcc2016.txt
-4,2016,paper,Enabling User-Policy-Confined VM Migration in Trusted Cloud Computing,Chuanwang Hou; Chenlin Huang; Huadong Dai; Yan Ding; Ligang He; Mengluo Ji,,amgcc2016.txt
-4,2016,paper,An Adaptive Resource Provisioning Method Using Job History Learning Technique in Hybrid Infrastructure,Jieun Choi; Yoonhee Kim,,amgcc2016.txt
-4,2016,paper,Parameter Tuning Model for Optimizing Application Performance on GPU,Nhat-Phuong Tran; Myungho Lee,,amgcc2016.txt
-4,2016,paper,Improving the Performance of Lustre File System in HPC Environments,Jaehyun Han; Deoksang Kim; Hyeonsang Eom,,amgcc2016.txt
-4,2016,paper,Utilizing Progressive File Layout Leveraging SSDs in HPC Cloud Environments,Donghun Koo; Jik-Soo Kim; Soonwook Hwang; Hyeonsang Eom; Jaehwan Lee,,amgcc2016.txt
-5,2017,paper,Analysis of Service-Oriented DBMS Organization,Woong Sul; Heon Young Yeom; Kwangil Cho; Hyungsoo Jung,,amgcc2017.txt
-5,2017,paper,A Case Study of Leveraging High-Throughput Distributed Message Queue System for Many-Task Computing on Hadoop,Cao Ngoc Nguyen; Jik-Soo Kim; Jaehwan Lee; Soonwook Hwang,,amgcc2017.txt
-5,2017,paper,Performance Optimization of Communication Subsystem in Scale-Out Distributed Storage,Uiseok Song; Bodon Jeong; Sungyong Park; Kwonyong Lee,,amgcc2017.txt
-5,2017,paper,OMBM: Optimized Memory Bandwidth Management for Ensuring QoS and High Server Utilization,Hanul Sung; Jeesoo Min; Sujin Ha; Hyeonsang Eom,,amgcc2017.txt
-5,2017,paper,ZonFS: A Storage Class Memory File System with Memory Zone Partitioning on Linux,Jang Woong Kim; Jae-Hoon Kim; Awais Khan; Youngjae Kim; Sungyong Park,,amgcc2017.txt
-5,2017,paper,SuperMan: A Novel System for Storing and Retrieving Scientific-Simulation Provenance for Efficient Job Executions on Computing Clusters,Young-Kyoon Suh; Jin Ma,,amgcc2017.txt
-5,2017,paper,A Study on Optimal Scheduling Using High-Bandwidth Memory of Knights Landing Processor,Seungwoo Rho; Geunchul Park; Jik-Soo Kim; Seoyoung Kim; Dukyun Nam,,amgcc2017.txt
-5,2017,paper,A Hybrid Cloud Resource Clustering Method Using Analysis of Application Characteristics,Yoori Oh; Yoonhee Kim,,amgcc2017.txt
-6,2018,paper,Efficient Classification of Application Characteristics by Using Hardware Performance Counters with Data Mining,Jieun Choi; Geunchul Park; Dukyun Nam,,amgcc2018.txt
-6,2018,paper,Effects of VM Placement Constraints in Heterogeneous Virtual Clusters,Seontae Kim; Young-ri Choi,,amgcc2018.txt
-6,2018,paper,Efficient Multi-GPU Memory Management for Deep Learning Acceleration,Youngrang Kim; Jaehwan Lee; Jik-Soo Kim; Hyunseung Jei; Hongchan Roh,,amgcc2018.txt
-6,2018,paper,Design of Skiplist Based Key-Value Store on Non-Volatile Memory,Qichen Chen; Heon Young Yeom,,amgcc2018.txt
-6,2018,paper,DymGPU: Dynamic Memory Management for Sharing GPUs in Virtualized Clouds,Younghun Park; Minwoo Gu; Sungju Yoo; Youngjae Kim; Sungyong Park,,amgcc2018.txt
-6,2018,paper,Design and Implementation of Software-Based Dynamically Connected Transport,Jiwoong Park; Heon Young Yeom,,amgcc2018.txt
-6,2018,paper,High Performance Parallel KMP Algorithm on a Heterogeneous Architecture,Soeun Park; Daehee Kim; Neungsoo Park; Myungho Lee,,amgcc2018.txt
-6,2018,paper,OMBM-ML: An Efficient Memory Bandwidth Management for Ensuring QoS and Improving Server Utilization,Jeesoo Min; Hanul Sung; Hyeonsang Eom,,amgcc2018.txt
-6,2018,paper,Toward an Adaptive Fair GPU Sharing Scheme in Container-Based Clusters,Jisun Oh; Seoyoung Kim; Yoonhee Kim,,amgcc2018.txt
-7,2019,paper,Towards Predicting GPGPU Performance for Concurrent Workloads,Sunggon Kim; Dongwhan Kim; Hyeonsang Eom; Yongseok Son,,amgcc2019.txt
-7,2019,paper,An I/O Isolation Scheme for Key-Value Store on Multiple Solid-State Drives,Hwajung Kim; Heon Young Yeom; Yongseok Son,,amgcc2019.txt
-7,2019,paper,Efficient Large-Scale Deep Learning Framework for Heterogeneous Multi-GPU Cluster,Youngrang Kim; Hyeonseong Choi; Jaehwan Lee; Jik-Soo Kim; Hyunseung Jei; Hongchan Roh,,amgcc2019.txt
-7,2019,paper,Network Resource Isolation in Serverless Cloud Function Service,Jeongchul Kim; Jungae Park; Kyungyong Lee,,amgcc2019.txt
-7,2019,paper,Gas Consumption-Aware Dynamic Load Balancing in Ethereum Sharding Environments,Sanghyeok Kim; Jeho Song; Sangyeon Woo; Youngjae Kim; Sungyong Park,,amgcc2019.txt
-7,2019,paper,Performance Analysis of Various Multi-and Many-Core Systems Centered on Memory,Seungwoo Rho; Jieun Choi; Geunchul Park; Chan-Yeol Park,,amgcc2019.txt
-7,2019,paper,Profiling Dynamic Data Access Patterns with Bounded Overhead and Accuracy,Seongjae Park; Yunjae Lee; Yoonhee Kim; Heon Young Yeom,,amgcc2019.txt
-7,2019,paper,TeX Bitmap Font Module for FreeType Rasterizer,Saima Majeed; Ammar Ul Hassan; Jaeyoung Choi,,amgcc2019.txt
-8,2020,paper,Empirical Analysis of the I/O Characteristics of a Highly Integrated Many-Core Processor,Cheongjun Lee; Jaehwan Lee; Donghun Koo; Chungyong Kim; Jiwoo Bang; Eun-Kyu Byun; Hyeonsang Eom,,amgcc2020.txt
-8,2020,paper,SW Runtime Estimation using Automata Theory and Deep Learning on HPC,Hyunjoon Cheon; Jinseung Ryu; Chan Yeol Park; Yo-Sub Han,,amgcc2020.txt
-8,2020,paper,An Efficient and Parallel Bad Block Checker for Parallelism of Storage Devices,Jaehyun Han; Guangyu Zhu; Eunseo Lee; Yongseok Son,,amgcc2020.txt
-8,2020,paper,Toward Interference-aware GPU Container Co-scheduling Learning from Application Profiles,Sejin Kim; Yoonhee Kim,,amgcc2020.txt
-8,2020,paper,Hyperparameter Optimization for Deep Residual Learning in Image Classification,Abbas Jafar; Myungho Lee,,amgcc2020.txt
-8,2020,paper,Performance Prediction of Sparse Matrix Multiplication on a Distributed BigData Processing Environment,Jueon Park; Kyungyong Lee,,amgcc2020.txt
-8,2020,paper,An adaptive page replacement scheme for scientific applications,Yunjae Lee; Heon Young Yeom; Hyuck Han,,amgcc2020.txt
-8,2020,paper,Evaluating performance of Parallel Matrix Multiplication Routine on Intel KNL and Xeon Scalable Processors,Thi My Tuyen Nguyen; Yoosang Park; Jaeyoung Choi; Raehyun Kim,,amgcc2020.txt
-8,2020,paper,An Energy-Efficient Service Scheduling Algorithm in Federated Edge Cloud,Yeonwoo Jeong; Khan Esrat Maria; Sungyong Park,,amgcc2020.txt
-9,2021,paper,An Efficient VM Scheduling Framework for Interactive Streaming Service,Jongbeen Han; Minwook Lee; Chanho Choi; Yongseok Son; Hyeonsang Eom,,amgcc2021.txt
-9,2021,paper,Data Separation Scheme on Lustre Metadata Server based on Multi-stream SSD,Cheongjun Lee; Jaehwan Lee; Chungyong Kim; Jiwoo Bang; Eun-Kyu Byun; Hyeonsang Eom,,amgcc2021.txt
-9,2021,paper,Development of QoS-aware agents with reinforcement learning for autoscaling of microservices on the cloud,Abeer Abdel Khaleq; Ilkyeun Ra,,amgcc2021.txt
-9,2021,paper,Implementing CUDA Unified Memory in the PyTorch Framework,Jake Choi; Heon Young Yeom; Yoonhee Kim,,amgcc2021.txt
-9,2021,paper,Is Data Migration Evil in the NVM File System?,Jungwook Han; Hongsu Byun; Hyungjoon Kwon; Sungyong Park; Youngjae Kim,,amgcc2021.txt
-9,2021,paper,MeLoN: Distributed Deep Learning meets the Big Data Platform,Dae-Cheol Kang; Seoungbeom Heo; Hyeounji Jang; Hyeock-Jin Lee; Minkyoung Cho; Jik-Soo Kim,,amgcc2021.txt
-9,2021,paper,Q-Spark: QoS Aware Micro-batch Stream Processing System Using Spark,Suyeon Lee; Yeonwoo Jeong; Minwoo Kim; Sungyong Park,,amgcc2021.txt
-9,2021,paper,Towards Scalable Manycore-Aware Persistent B+- Trees for Efficient Indexing in Cloud Environments,Safdar Jamil; Awais Khan; Bernd Burastaller; Youngjae Kim,,amgcc2021.txt
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,An adaptive data transfer algorithm using block device reconfiguration in virtual MapReduce clusters,Kwonyong Lee; Yoonsung Nam; Taekhee Kim; Sungyong Park,,,amgcc2013.txt
+1,2013,paper,Autonomic load balancing mechanisms in the P2P desktop grid,Jik-Soo Kim; Beomseok Nam; Alan Sussman,,,amgcc2013.txt
+1,2013,paper,A vision for monitoring cloud application platforms as sensor networks,Rustem Dautov; Iraklis Paraskakis,,,amgcc2013.txt
+1,2013,paper,An integrated management system of virtual resources based on virtualization API and data distribution service,Yongseong Cho; Jongsun Choi; Jaeyoung Choi,,,amgcc2013.txt
+1,2013,paper,An allocation and provisioning model of science cloud for high throughput computing applications,Seoyoung Kim; Jik-Soo Kim; Soonwook Hwang; Yoonhee Kim,,,amgcc2013.txt
+1,2013,paper,Self-optimizing autonomic control of geographically distributed collaboration applications,Bogdan Solomon; Dan Ionescu; Cristian Gadea; Stejarel Veres; Marin Litoiu,,,amgcc2013.txt
+1,2013,paper,Simulation process support for climate data analysis,YunHee Kang; Sang Hwan Kung; Haeng Jin Jang,,,amgcc2013.txt
+2,2014,invited,Federation of Cloud Computing to Create a Uniform e-infrastructure for Research,David Wallom,,,amgcc2014.txt
+2,2014,paper,VM Auto-Scaling for Workflows in Hybrid Cloud Computing,Younsun Ahn; Yoonhee Kim,,,amgcc2014.txt
+2,2014,paper,Collaborative Multi-dimensional Dataset Processing with Distributed Cache Infrastructure in the Cloud,Youngmoon Eom; Jonghwan Moon; Jinwoong Kim; Beomseok Nam,,,amgcc2014.txt
+2,2014,paper,Towards a Multi-cluster Analytical Engine for Transportation Data,Mark Shtern; Rizwan Mian; Marin Litoiu; Saeed Zareian; Hossam Abdelgawad; Ali Tizghadam,,,amgcc2014.txt
+2,2014,paper,A User-Level File System for Fast Storage Devices,Yongseok Son; Nae Young Song; Hyuck Han; Hyeonsang Eom; Heon Young Yeom,,,amgcc2014.txt
+2,2014,paper,High Performance Parallelization of Boyer-Moore Algorithm on Many-Core Accelerators,Yosang Jeong; Myungho Lee; Dukyun Nam; Jik-Soo Kim; Soonwook Hwang,,,amgcc2014.txt
+2,2014,paper,Autonomic Resource Allocation and Delay Optimization of Distributed Applications on Cloud,Sarath Malipeddi; Pranav Nair; P. S. Saikrishna; Ramkrishna Pasumarthy,,,amgcc2014.txt
+3,2015,paper,"Fine-Grained, Adaptive Resource Sharing for Real Pay-Per-Use Pricing in Clouds",Young Choon Lee; Youngjin Kim; Hyuck Han; Sooyong Kang,,,amgcc2015.txt
+3,2015,paper,Feasibility of the Computation Task Offloading to GPGPU-enabled Devices in Mobile Cloud,Kihan Choi; Jaehun Lee; Youngjin Kim; Sooyong Kang; Hyuck Han,,,amgcc2015.txt
+3,2015,paper,Performance Analysis of Loosely Coupled Applications in Heterogeneous Distributed Computing Systems,Eunji Hwang; Seontae Kim; Tae-kyung Yoo; Jik-Soo Kim; Soonwook Hwang; Young-ri Choi,,,amgcc2015.txt
+3,2015,paper,SCOUT: A Monitor and Profiler of Grid Resources for Large-Scale Scientific Computing,Md. Azam Hossain; Hieu Trong Vu; Jik-Soo Kim; Myungho Lee; Soonwook Hwang,,,amgcc2015.txt
+3,2015,paper,A CPU Overhead-Aware VM Placement Algorithm for Network Bandwidth Guarantee in Virtualized Data Centers,Kwonyong Lee; Sungyong Park,,,amgcc2015.txt
+3,2015,paper,An Empirical Evaluation of NVM Express SSD,Yongseok Son; Hara Kang; Hyuck Han; Heon Young Yeom,,,amgcc2015.txt
+3,2015,paper,A Job Dispatch Optimization Method on Cluster and Cloud for Large-Scale High-Throughput Computing Service,Jieun Choi; Seoyoung Kim; Theodora Adufu; Soonwook Hwang; Yoonhee Kim,,,amgcc2015.txt
+4,2016,paper,Improving Performance of Cloud Key-Value Storage Using Flushing Optimization,Yongseok Son; Hara Kang; Hyuck Han; Heon Young Yeom,,,amgcc2016.txt
+4,2016,paper,KOHA: Building a Kafka-Based Distributed Queue System on the Fly in a Hadoop Cluster,Cao Ngoc Nguyen; Jik-Soo Kim; Soonwook Hwang,,,amgcc2016.txt
+4,2016,paper,An Energy-Aware Service Function Chaining and Reconfiguration Algorithm in NFV,Siri Kim; Yunjung Han; Sungyong Park,,,amgcc2016.txt
+4,2016,paper,A Dynamic Message-Aware Communication Scheduler for Ceph Storage System,Yunjung Han; Kwonyong Lee; Sungyong Park,,,amgcc2016.txt
+4,2016,paper,Enabling User-Policy-Confined VM Migration in Trusted Cloud Computing,Chuanwang Hou; Chenlin Huang; Huadong Dai; Yan Ding; Ligang He; Mengluo Ji,,,amgcc2016.txt
+4,2016,paper,An Adaptive Resource Provisioning Method Using Job History Learning Technique in Hybrid Infrastructure,Jieun Choi; Yoonhee Kim,,,amgcc2016.txt
+4,2016,paper,Parameter Tuning Model for Optimizing Application Performance on GPU,Nhat-Phuong Tran; Myungho Lee,,,amgcc2016.txt
+4,2016,paper,Improving the Performance of Lustre File System in HPC Environments,Jaehyun Han; Deoksang Kim; Hyeonsang Eom,,,amgcc2016.txt
+4,2016,paper,Utilizing Progressive File Layout Leveraging SSDs in HPC Cloud Environments,Donghun Koo; Jik-Soo Kim; Soonwook Hwang; Hyeonsang Eom; Jaehwan Lee,,,amgcc2016.txt
+5,2017,paper,Analysis of Service-Oriented DBMS Organization,Woong Sul; Heon Young Yeom; Kwangil Cho; Hyungsoo Jung,,,amgcc2017.txt
+5,2017,paper,A Case Study of Leveraging High-Throughput Distributed Message Queue System for Many-Task Computing on Hadoop,Cao Ngoc Nguyen; Jik-Soo Kim; Jaehwan Lee; Soonwook Hwang,,,amgcc2017.txt
+5,2017,paper,Performance Optimization of Communication Subsystem in Scale-Out Distributed Storage,Uiseok Song; Bodon Jeong; Sungyong Park; Kwonyong Lee,,,amgcc2017.txt
+5,2017,paper,OMBM: Optimized Memory Bandwidth Management for Ensuring QoS and High Server Utilization,Hanul Sung; Jeesoo Min; Sujin Ha; Hyeonsang Eom,,,amgcc2017.txt
+5,2017,paper,ZonFS: A Storage Class Memory File System with Memory Zone Partitioning on Linux,Jang Woong Kim; Jae-Hoon Kim; Awais Khan; Youngjae Kim; Sungyong Park,,,amgcc2017.txt
+5,2017,paper,SuperMan: A Novel System for Storing and Retrieving Scientific-Simulation Provenance for Efficient Job Executions on Computing Clusters,Young-Kyoon Suh; Jin Ma,,,amgcc2017.txt
+5,2017,paper,A Study on Optimal Scheduling Using High-Bandwidth Memory of Knights Landing Processor,Seungwoo Rho; Geunchul Park; Jik-Soo Kim; Seoyoung Kim; Dukyun Nam,,,amgcc2017.txt
+5,2017,paper,A Hybrid Cloud Resource Clustering Method Using Analysis of Application Characteristics,Yoori Oh; Yoonhee Kim,,,amgcc2017.txt
+6,2018,paper,Efficient Classification of Application Characteristics by Using Hardware Performance Counters with Data Mining,Jieun Choi; Geunchul Park; Dukyun Nam,,,amgcc2018.txt
+6,2018,paper,Effects of VM Placement Constraints in Heterogeneous Virtual Clusters,Seontae Kim; Young-ri Choi,,,amgcc2018.txt
+6,2018,paper,Efficient Multi-GPU Memory Management for Deep Learning Acceleration,Youngrang Kim; Jaehwan Lee; Jik-Soo Kim; Hyunseung Jei; Hongchan Roh,,,amgcc2018.txt
+6,2018,paper,Design of Skiplist Based Key-Value Store on Non-Volatile Memory,Qichen Chen; Heon Young Yeom,,,amgcc2018.txt
+6,2018,paper,DymGPU: Dynamic Memory Management for Sharing GPUs in Virtualized Clouds,Younghun Park; Minwoo Gu; Sungju Yoo; Youngjae Kim; Sungyong Park,,,amgcc2018.txt
+6,2018,paper,Design and Implementation of Software-Based Dynamically Connected Transport,Jiwoong Park; Heon Young Yeom,,,amgcc2018.txt
+6,2018,paper,High Performance Parallel KMP Algorithm on a Heterogeneous Architecture,Soeun Park; Daehee Kim; Neungsoo Park; Myungho Lee,,,amgcc2018.txt
+6,2018,paper,OMBM-ML: An Efficient Memory Bandwidth Management for Ensuring QoS and Improving Server Utilization,Jeesoo Min; Hanul Sung; Hyeonsang Eom,,,amgcc2018.txt
+6,2018,paper,Toward an Adaptive Fair GPU Sharing Scheme in Container-Based Clusters,Jisun Oh; Seoyoung Kim; Yoonhee Kim,,,amgcc2018.txt
+7,2019,paper,Towards Predicting GPGPU Performance for Concurrent Workloads,Sunggon Kim; Dongwhan Kim; Hyeonsang Eom; Yongseok Son,,,amgcc2019.txt
+7,2019,paper,An I/O Isolation Scheme for Key-Value Store on Multiple Solid-State Drives,Hwajung Kim; Heon Young Yeom; Yongseok Son,,,amgcc2019.txt
+7,2019,paper,Efficient Large-Scale Deep Learning Framework for Heterogeneous Multi-GPU Cluster,Youngrang Kim; Hyeonseong Choi; Jaehwan Lee; Jik-Soo Kim; Hyunseung Jei; Hongchan Roh,,,amgcc2019.txt
+7,2019,paper,Network Resource Isolation in Serverless Cloud Function Service,Jeongchul Kim; Jungae Park; Kyungyong Lee,,,amgcc2019.txt
+7,2019,paper,Gas Consumption-Aware Dynamic Load Balancing in Ethereum Sharding Environments,Sanghyeok Kim; Jeho Song; Sangyeon Woo; Youngjae Kim; Sungyong Park,,,amgcc2019.txt
+7,2019,paper,Performance Analysis of Various Multi-and Many-Core Systems Centered on Memory,Seungwoo Rho; Jieun Choi; Geunchul Park; Chan-Yeol Park,,,amgcc2019.txt
+7,2019,paper,Profiling Dynamic Data Access Patterns with Bounded Overhead and Accuracy,Seongjae Park; Yunjae Lee; Yoonhee Kim; Heon Young Yeom,,,amgcc2019.txt
+7,2019,paper,TeX Bitmap Font Module for FreeType Rasterizer,Saima Majeed; Ammar Ul Hassan; Jaeyoung Choi,,,amgcc2019.txt
+8,2020,paper,Empirical Analysis of the I/O Characteristics of a Highly Integrated Many-Core Processor,Cheongjun Lee; Jaehwan Lee; Donghun Koo; Chungyong Kim; Jiwoo Bang; Eun-Kyu Byun; Hyeonsang Eom,,,amgcc2020.txt
+8,2020,paper,SW Runtime Estimation using Automata Theory and Deep Learning on HPC,Hyunjoon Cheon; Jinseung Ryu; Chan Yeol Park; Yo-Sub Han,,,amgcc2020.txt
+8,2020,paper,An Efficient and Parallel Bad Block Checker for Parallelism of Storage Devices,Jaehyun Han; Guangyu Zhu; Eunseo Lee; Yongseok Son,,,amgcc2020.txt
+8,2020,paper,Toward Interference-aware GPU Container Co-scheduling Learning from Application Profiles,Sejin Kim; Yoonhee Kim,,,amgcc2020.txt
+8,2020,paper,Hyperparameter Optimization for Deep Residual Learning in Image Classification,Abbas Jafar; Myungho Lee,,,amgcc2020.txt
+8,2020,paper,Performance Prediction of Sparse Matrix Multiplication on a Distributed BigData Processing Environment,Jueon Park; Kyungyong Lee,,,amgcc2020.txt
+8,2020,paper,An adaptive page replacement scheme for scientific applications,Yunjae Lee; Heon Young Yeom; Hyuck Han,,,amgcc2020.txt
+8,2020,paper,Evaluating performance of Parallel Matrix Multiplication Routine on Intel KNL and Xeon Scalable Processors,Thi My Tuyen Nguyen; Yoosang Park; Jaeyoung Choi; Raehyun Kim,,,amgcc2020.txt
+8,2020,paper,An Energy-Efficient Service Scheduling Algorithm in Federated Edge Cloud,Yeonwoo Jeong; Khan Esrat Maria; Sungyong Park,,,amgcc2020.txt
+9,2021,paper,An Efficient VM Scheduling Framework for Interactive Streaming Service,Jongbeen Han; Minwook Lee; Chanho Choi; Yongseok Son; Hyeonsang Eom,,,amgcc2021.txt
+9,2021,paper,Data Separation Scheme on Lustre Metadata Server based on Multi-stream SSD,Cheongjun Lee; Jaehwan Lee; Chungyong Kim; Jiwoo Bang; Eun-Kyu Byun; Hyeonsang Eom,,,amgcc2021.txt
+9,2021,paper,Development of QoS-aware agents with reinforcement learning for autoscaling of microservices on the cloud,Abeer Abdel Khaleq; Ilkyeun Ra,,,amgcc2021.txt
+9,2021,paper,Implementing CUDA Unified Memory in the PyTorch Framework,Jake Choi; Heon Young Yeom; Yoonhee Kim,,,amgcc2021.txt
+9,2021,paper,Is Data Migration Evil in the NVM File System?,Jungwook Han; Hongsu Byun; Hyungjoon Kwon; Sungyong Park; Youngjae Kim,,,amgcc2021.txt
+9,2021,paper,MeLoN: Distributed Deep Learning meets the Big Data Platform,Dae-Cheol Kang; Seoungbeom Heo; Hyeounji Jang; Hyeock-Jin Lee; Minkyoung Cho; Jik-Soo Kim,,,amgcc2021.txt
+9,2021,paper,Q-Spark: QoS Aware Micro-batch Stream Processing System Using Spark,Suyeon Lee; Yeonwoo Jeong; Minwoo Kim; Sungyong Park,,,amgcc2021.txt
+9,2021,paper,Towards Scalable Manycore-Aware Persistent B+- Trees for Efficient Indexing in Cloud Environments,Safdar Jamil; Awais Khan; Bernd Burastaller; Youngjae Kim,,,amgcc2021.txt
