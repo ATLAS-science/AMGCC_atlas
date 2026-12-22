@@ -1,6 +1,6 @@
 # AMGCC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/AMGCC_atlas/**
+**Open the atlas: https://atlas-science.github.io/AMGCC_atlas/**
 
 A map of the people of **AMGCC, the International Workshop on Autonomic Management of High Performance Grid and Cloud Computing**: a workshop on grids and clouds of computers that manage themselves.
 
